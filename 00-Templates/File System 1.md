@@ -20,6 +20,7 @@ ls *.txt #alle txt files
 ls log.* #alle log.xxxxxxxxxxx files
 ls *x* #alle mit x
 ls file? #? ist platzghlater für EIN Zeichen
+ls -i #zeigt den inode des files mit an
 
 ls file[12] #files mit am ende 1 oder 2
 ls file[1-4] #files mit am ende 1 bis 4 am Ende

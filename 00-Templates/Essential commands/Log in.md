@@ -1,8 +1,4 @@
 
-
-
-
-## 💻 Log in
 ```bash
 # Beschreibung des Befehls
 ip -a #inet ist lokale ip adresse

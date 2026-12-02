@@ -22,6 +22,7 @@ command line substitution:
 echo "Today is $(date)" > /home/student/today.txt
 touch /home/student/file_$(date +%F)
 
+su :im namen von handeln
 sudo !! #vorherigen befehl als sudo
 !! #repeats the previous command in Bash
 

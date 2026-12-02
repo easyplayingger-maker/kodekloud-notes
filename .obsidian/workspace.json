@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-Templates/File System 2.md",
+                "file": "00-Templates/Links.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "File System 2"
+              "title": "Links"
             }
           }
         ]
@@ -191,6 +191,7 @@
   },
   "active": "749df70c67681724",
   "lastOpenFiles": [
+    "00-Templates/File System 2.md",
     "00-Templates/File System 1.md",
     "00-Templates/Basics.md",
     "00-Templates/Essential commands/Log in.md",
@@ -202,7 +203,6 @@
     "99-Assets/ksi3ej5znxkhuilnoang.pdf",
     "ksi3ej5znxkhuilnoang.pdf",
     "00-Templates/Links.md",
-    "00-Templates/File System 2.md",
     "99-Assets/Pasted image 20261201120739.png",
     "99-Assets/Pasted image 20261201120713.png",
     "99-Assets/Pasted image 20261201112939.png",

@@ -25,6 +25,21 @@ touch /home/student/file_$(date +%F)
 sudo !! #vorherigen befehl als sudo
 !! #repeats the previous command in Bash
 
+ls --help 
+
+apropos director #all man pages with director in the name
+	wenn fehlermelduung: sudo mandb
+apropos -s 1,8 director #sections 1 und 8 nur da dort die commands drin stecken!
+
+hostnamectl (1)      - Control the system hostname
+
+man man 
+
+
+
+
+
+
 
 
 

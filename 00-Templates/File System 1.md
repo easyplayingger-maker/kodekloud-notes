@@ -36,6 +36,8 @@ ls *.{log,txt} #files mit log oder txt endung
 
 ls .* #alle hidden files
 ls -a #s.o.
+ls -alh #h ist human readable file size
+
 
  
 

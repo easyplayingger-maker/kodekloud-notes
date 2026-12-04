@@ -14,6 +14,14 @@ egrep  für extendet regex um nicht kompliziert zu escapen.
 egrep -r '0{3,}' /etc : hier mindistens 3 nullen hintereinander, max wäre nach dem komma
 egrep -r '10{,3}' /etc/
 
+egrep -r '10{3}' /etc/
+
+? : zeichen davor kommt ein oder null mal vor. also optional
+| or operqator
+[] : ein zeichen aus den ranges a-z, 0-9, abz954
+? ist der optional operator
+
+
 
 
 

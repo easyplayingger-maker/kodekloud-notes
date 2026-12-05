@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-LFCS/User and Groups/Local Groups and Group Memberships.md",
+                "file": "00-LFCS/User and Groups/Manage User Privileges.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Local Groups and Group Memberships"
+              "title": "Manage User Privileges"
             }
           }
         ]
@@ -191,8 +191,9 @@
   },
   "active": "749df70c67681724",
   "lastOpenFiles": [
-    "00-LFCS/User and Groups/Local User Accounts.md",
     "00-LFCS/User and Groups/Local Groups and Group Memberships.md",
+    "00-LFCS/User and Groups/Manage User Privileges.md",
+    "00-LFCS/User and Groups/Local User Accounts.md",
     "00-LFCS/Essential commands/File Content, Regex/Regular Expressions.md",
     "00-LFCS/User and Groups",
     "00-LFCS/Cheatsheet.md",
